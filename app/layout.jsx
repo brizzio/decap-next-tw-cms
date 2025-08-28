@@ -16,23 +16,14 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-    return (
-        <html lang="en" data-theme="lofi" className={inter.variable}>
-            <head>
-                <link rel="icon" href="/favicon.ico" sizes="any" />
-                <meta name="viewport" content="width=device-width, initial-scale=1" />
-            </head>
-            <body className="antialiased text-white bg-[#0F4663] grow">
-                <ThemeProvider 
-                 theme={{
-                    primary: "#2bdcd2",  // Define primary color here
-                    secondary: "#016968", // Define other colors as needed
-                    info: "#2bdcd2",
-                }}
-                >
-                    {children}
-               </ThemeProvider>
-            </body>
-        </html>
-    );
+  return (
+    <html lang="en" className={inter.variable}>
+      <head>
+        <link rel="icon" href="/favicon.ico" />
+      </head>
+      <body>
+        {children}
+      </body>
+    </html>
+  );
 }
